@@ -1,0 +1,28 @@
+{
+    "name": "mirzaabdulazizbaig/sql-splitter",
+    "description": "Split MySQL/MariaDB .sql scripts into statements, with DELIMITER, quote and comment handling. Zero dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["sql", "mysql", "mariadb", "splitter", "parser", "delimiter", "migration", "installer", "pdo", "triggers", "stored-procedures"],
+    "authors": [
+        {
+            "name": "Mirza Abdul Aziz Baig",
+            "homepage": "https://github.com/Mirzaabdulazizbaig"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "suggest": {
+        "ext-pdo": "Needed for SqlSplitter::run() and SqlSplitter::runFile()"
+    },
+    "autoload": {
+        "psr-4": {
+            "AzizBaig\\SqlSplitter\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "minimum-stability": "stable"
+}

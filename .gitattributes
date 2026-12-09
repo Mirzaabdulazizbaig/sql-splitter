@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Keep installs small: Composer users only need src/
+/tests            export-ignore
+/.github          export-ignore
+/.gitattributes   export-ignore
+/.gitignore       export-ignore
+/CHANGELOG.md     export-ignore
